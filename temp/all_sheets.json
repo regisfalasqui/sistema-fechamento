@@ -1,0 +1,599 @@
+﻿[
+    {
+        "Name":  "FORNECEDOR",
+        "RowCount":  873,
+        "ColCount":  2,
+        "Preview":  [
+                        [
+                            "Rótulos de Linha",
+                            "Soma de TOTAL"
+                        ],
+                        [
+                            "COMERCIAL 2001 DO BRASIL",
+                            387338.33999999997
+                        ],
+                        [
+                            "ARTGRAF",
+                            167081.3
+                        ],
+                        [
+                            "COFEMA SUMARE",
+                            107450.04239999998
+                        ],
+                        [
+                            "MERITO COMERCIAL",
+                            90522.85
+                        ]
+                    ]
+    },
+    {
+        "Name":  "DADOS JANEIRO",
+        "RowCount":  1727,
+        "ColCount":  8,
+        "Preview":  [
+                        [
+                            "COD",
+                            "FORNECEDOR",
+                            "CADASTRO",
+                            "DESC",
+                            "OUTRAS_DESP",
+                            "TOTAL",
+                            "COMPRADOR",
+                            "STATUS"
+                        ],
+                        [
+                            114834,
+                            "MERCADO LIVRE - FORNECEDOR",
+                            46052,
+                            0,
+                            0,
+                            147.8,
+                            "KROCHA",
+                            "COMPRADO"
+                        ],
+                        [
+                            114833,
+                            "MERCADO LIVRE - FORNECEDOR",
+                            46052,
+                            0,
+                            0,
+                            157.55,
+                            "KROCHA",
+                            "COMPRADO"
+                        ],
+                        [
+                            114832,
+                            "MERCADO LIVRE - FORNECEDOR",
+                            46052,
+                            0,
+                            0,
+                            288,
+                            "KROCHA",
+                            "COMPRADO"
+                        ],
+                        [
+                            114831,
+                            "MERCADO LIVRE - FORNECEDOR",
+                            46052,
+                            0,
+                            0,
+                            295.8,
+                            "KROCHA",
+                            "PENDENTE"
+                        ]
+                    ]
+    },
+    {
+        "Name":  "JANEIRO 2026",
+        "RowCount":  701,
+        "ColCount":  8,
+        "Preview":  [
+                        [
+                            "STATUS",
+                            "(Vários itens)",
+                            null,
+                            "STATUS",
+                            "(Vários itens)",
+                            null,
+                            null,
+                            null
+                        ],
+                        [
+                            null,
+                            null,
+                            null,
+                            null,
+                            null,
+                            null,
+                            null,
+                            null
+                        ],
+                        [
+                            "COMPRADO",
+                            "Soma de TOTAL",
+                            null,
+                            "Comprador",
+                            "Pedidos",
+                            null,
+                            null,
+                            null
+                        ],
+                        [
+                            "DAIANE",
+                            1080012.2738000003,
+                            null,
+                            "DAIANE",
+                            385,
+                            null,
+                            null,
+                            null
+                        ],
+                        [
+                            "JVIOTTI",
+                            699973.73699999985,
+                            null,
+                            "JVIOTTI",
+                            288,
+                            null,
+                            null,
+                            null
+                        ]
+                    ]
+    },
+    {
+        "Name":  "DADOS FEVEREIRO",
+        "RowCount":  1580,
+        "ColCount":  8,
+        "Preview":  [
+                        [
+                            "COD",
+                            "FORNECEDOR",
+                            "CADASTRO",
+                            "DESC",
+                            "OUTRAS_DESP",
+                            "TOTAL",
+                            "COMPRADOR",
+                            "STATUS"
+                        ],
+                        [
+                            116415,
+                            "JDE CAFES",
+                            46078,
+                            0,
+                            0,
+                            834.1,
+                            "GENARO",
+                            "OK"
+                        ],
+                        [
+                            116414,
+                            "MERCADO LIVRE - FORNECEDOR",
+                            46080,
+                            0,
+                            0,
+                            39.9,
+                            "KROCHA",
+                            "PENDENTE"
+                        ],
+                        [
+                            116413,
+                            "MERCADO LIVRE - FORNECEDOR",
+                            46080,
+                            0,
+                            0,
+                            77.89,
+                            "KROCHA",
+                            "COMPRADO"
+                        ],
+                        [
+                            116412,
+                            "MERCADO LIVRE - FORNECEDOR",
+                            46080,
+                            0,
+                            0,
+                            106.5,
+                            "G.OLIVEIRA",
+                            "PENDENTE"
+                        ]
+                    ]
+    },
+    {
+        "Name":  "FEVEREIRO 2026",
+        "RowCount":  701,
+        "ColCount":  8,
+        "Preview":  [
+                        [
+                            "STATUS",
+                            "(Vários itens)",
+                            null,
+                            "STATUS",
+                            "(Vários itens)",
+                            null,
+                            null,
+                            null
+                        ],
+                        [
+                            null,
+                            null,
+                            null,
+                            null,
+                            null,
+                            null,
+                            null,
+                            null
+                        ],
+                        [
+                            "COMPRADO",
+                            "Soma de TOTAL",
+                            null,
+                            "Comprador",
+                            "Pedidos",
+                            null,
+                            null,
+                            null
+                        ],
+                        [
+                            "KROCHA",
+                            774920.99479999987,
+                            null,
+                            "KROCHA",
+                            521,
+                            null,
+                            null,
+                            null
+                        ],
+                        [
+                            "DAIANE",
+                            989026.52169999934,
+                            null,
+                            "DAIANE",
+                            327,
+                            null,
+                            null,
+                            null
+                        ]
+                    ]
+    },
+    {
+        "Name":  "DADOS MARÇO",
+        "RowCount":  2039,
+        "ColCount":  8,
+        "Preview":  [
+                        [
+                            "COD",
+                            "FORNECEDOR",
+                            "CADASTRO",
+                            "DESC",
+                            "OUTRAS_DESP",
+                            "TOTAL",
+                            "COMPRADOR",
+                            "STATUS"
+                        ],
+                        [
+                            118586,
+                            "COMERCIAL 2001 DO BRASIL",
+                            46106,
+                            0,
+                            0,
+                            1412.9,
+                            "GENARO",
+                            "OK"
+                        ],
+                        [
+                            118455,
+                            "ANT FERRAMENTAS MATRIZ",
+                            46112,
+                            0,
+                            0,
+                            9281.99,
+                            "KROCHA",
+                            "OK"
+                        ],
+                        [
+                            118454,
+                            "KALUNGA",
+                            46112,
+                            0,
+                            0,
+                            553.8,
+                            "KROCHA",
+                            "RECEBIMENTO"
+                        ],
+                        [
+                            118453,
+                            "IPLACAS SINALIZACAO",
+                            46112,
+                            0,
+                            0,
+                            299.85,
+                            "DAIANE",
+                            "COMPRADO"
+                        ]
+                    ]
+    },
+    {
+        "Name":  "MARÇO 2026",
+        "RowCount":  701,
+        "ColCount":  8,
+        "Preview":  [
+                        [
+                            "STATUS",
+                            "(Vários itens)",
+                            null,
+                            "STATUS",
+                            "(Vários itens)",
+                            null,
+                            null,
+                            null
+                        ],
+                        [
+                            null,
+                            null,
+                            null,
+                            null,
+                            null,
+                            null,
+                            null,
+                            null
+                        ],
+                        [
+                            "COMPRADO",
+                            "Soma de TOTAL",
+                            null,
+                            "Comprador",
+                            "Pedidos",
+                            null,
+                            null,
+                            null
+                        ],
+                        [
+                            "DAIANE",
+                            1765226.017,
+                            null,
+                            "DAIANE",
+                            395,
+                            null,
+                            null,
+                            null
+                        ],
+                        [
+                            "KROCHA",
+                            868234.67830000038,
+                            null,
+                            "KROCHA",
+                            512,
+                            null,
+                            null,
+                            null
+                        ]
+                    ]
+    },
+    {
+        "Name":  "DADOS ABRIL",
+        "RowCount":  2039,
+        "ColCount":  8,
+        "Preview":  [
+                        [
+                            "COD",
+                            "FORNECEDOR",
+                            "CADASTRO",
+                            "DESC",
+                            "OUTRAS_DESP",
+                            "TOTAL",
+                            "COMPRADOR",
+                            "STATUS"
+                        ],
+                        [
+                            120236,
+                            "CASA DO LOJISTA",
+                            46142,
+                            17.11,
+                            0,
+                            504.34,
+                            "KROCHA",
+                            "RECEBIMENTO"
+                        ],
+                        [
+                            120235,
+                            "BANDEIRANTES",
+                            46142,
+                            0,
+                            0,
+                            24,
+                            "DAIANE",
+                            "RECEBIMENTO"
+                        ],
+                        [
+                            120234,
+                            "DRACO",
+                            46142,
+                            0,
+                            0,
+                            2680,
+                            "JEEH",
+                            "CANCELADO"
+                        ],
+                        [
+                            120233,
+                            "ARTESANA BELENZINHO",
+                            46142,
+                            0,
+                            0,
+                            907.8,
+                            "JEEH",
+                            "CANCELADO"
+                        ]
+                    ]
+    },
+    {
+        "Name":  "ABRIL 2026",
+        "RowCount":  701,
+        "ColCount":  8,
+        "Preview":  [
+                        [
+                            "STATUS",
+                            "(Vários itens)",
+                            null,
+                            "STATUS",
+                            "(Vários itens)",
+                            null,
+                            null,
+                            null
+                        ],
+                        [
+                            null,
+                            null,
+                            null,
+                            null,
+                            null,
+                            null,
+                            null,
+                            null
+                        ],
+                        [
+                            "COMPRADO",
+                            "Soma de TOTAL",
+                            null,
+                            "Comprador",
+                            "Pedidos",
+                            null,
+                            null,
+                            null
+                        ],
+                        [
+                            "DAIANE",
+                            1099909.2601,
+                            null,
+                            "DAIANE",
+                            316,
+                            null,
+                            null,
+                            null
+                        ],
+                        [
+                            "KROCHA",
+                            791279.9571,
+                            null,
+                            "KROCHA",
+                            389,
+                            null,
+                            null,
+                            null
+                        ]
+                    ]
+    },
+    {
+        "Name":  "DADOS ABRIL (2)",
+        "RowCount":  2039,
+        "ColCount":  8,
+        "Preview":  [
+                        [
+                            "COD",
+                            "FORNECEDOR",
+                            "CADASTRO",
+                            "DESC",
+                            "OUTRAS_DESP",
+                            "TOTAL",
+                            "COMPRADOR",
+                            "STATUS"
+                        ],
+                        [
+                            119652,
+                            "MERCADO LIVRE - FORNECEDOR",
+                            46134,
+                            0,
+                            0,
+                            655,
+                            "G.OLIVEIRA",
+                            "PENDENTE"
+                        ],
+                        [
+                            119651,
+                            "MERCADO LIVRE - FORNECEDOR",
+                            46134,
+                            0,
+                            0,
+                            186.48,
+                            "G.OLIVEIRA",
+                            "PENDENTE"
+                        ],
+                        [
+                            119650,
+                            "MERCADO LIVRE - FORNECEDOR",
+                            46134,
+                            0,
+                            0,
+                            119.56,
+                            "G.OLIVEIRA",
+                            "PENDENTE"
+                        ],
+                        [
+                            119649,
+                            "KIM INSTRUMENTACAO - 04.799.945/0001-76",
+                            46134,
+                            0,
+                            0,
+                            330,
+                            "JEEH",
+                            "PENDENTE"
+                        ]
+                    ]
+    },
+    {
+        "Name":  "ABRIL 2026 (2)",
+        "RowCount":  701,
+        "ColCount":  8,
+        "Preview":  [
+                        [
+                            "STATUS",
+                            "(Vários itens)",
+                            null,
+                            "STATUS",
+                            "(Vários itens)",
+                            null,
+                            null,
+                            null
+                        ],
+                        [
+                            null,
+                            null,
+                            null,
+                            null,
+                            null,
+                            null,
+                            null,
+                            null
+                        ],
+                        [
+                            "COMPRADO",
+                            "Soma de TOTAL",
+                            null,
+                            "Comprador",
+                            "Pedidos",
+                            null,
+                            null,
+                            null
+                        ],
+                        [
+                            "DAIANE",
+                            1099909.2601,
+                            null,
+                            "DAIANE",
+                            316,
+                            null,
+                            null,
+                            null
+                        ],
+                        [
+                            "KROCHA",
+                            791279.9571,
+                            null,
+                            "KROCHA",
+                            389,
+                            null,
+                            null,
+                            null
+                        ]
+                    ]
+    }
+]
