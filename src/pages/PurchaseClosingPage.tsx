@@ -273,19 +273,7 @@ const PurchaseClosingPage = () => {
       .map(d => getStandardBuyerName(d.comprador, activeBuyers))
       .filter(Boolean);
     
-    const uniqueNormalized = Array.from(new Set(mappedBuyers)).sort();
-    
-    // Only show buyers marked as "Comprador Ativo" in the system
-    if (activeBuyers.length > 0) {
-      return uniqueNormalized.filter(name => 
-        activeBuyers.some(activeName => {
-          const activeFirst = activeName.split(" ")[0];
-          return activeFirst === name || (activeFirst === "JENNYFER" && name === "JENNYVER") || (activeFirst === "JENNYVER" && name === "JENNYFER");
-        })
-      );
-    }
-    
-    return uniqueNormalized;
+    return Array.from(new Set(mappedBuyers)).sort();
   }, [data, activeBuyers]);
 
   // === FILTER ===
@@ -316,14 +304,6 @@ const PurchaseClosingPage = () => {
     const grouped: Record<string, { total: number, count: number }> = {};
     filteredData.forEach(d => {
       const standardName = getStandardBuyerName(d.comprador, activeBuyers);
-      
-      // Only include if matches an active buyer
-      const isActive = activeBuyers.length === 0 || activeBuyers.some(activeName => {
-        const activeFirst = activeName.split(" ")[0];
-        return activeFirst === standardName || (activeFirst === "JENNYFER" && standardName === "JENNYVER") || (activeFirst === "JENNYVER" && standardName === "JENNYFER");
-      });
-      
-      if (!isActive) return;
       
       if (!grouped[standardName]) grouped[standardName] = { total: 0, count: 0 };
       grouped[standardName].total += (d.total || 0);
